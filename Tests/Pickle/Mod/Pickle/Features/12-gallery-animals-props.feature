@@ -28,7 +28,7 @@
 #
 # PLAN, one line per picture (a time, b decor, c living, d look, e action and instant, f composition, g what it says and what makes it readable without a caption, j the mod at 268 px).
 #  1. DAWN 7h, Clear, `right-bank`, OPENER. a: 7h, clear, 60 ticks set-up then 60 of walk. b: TorchLamp lit (146, 134), Brazier lit (143, 134), Plant_Daylily fully grown (145, 131), VFEPD_WoodenWagon (149, 134),
-#        VFEPD_WoodenLogs (139, 134), VFEPD_HayBaleMedium (147, 130), VFEPD_FoodBox (147, 132) (the trader's load), Plant_YellowTallGrass fully grown (142, 130), (139, 131), (150, 131); the existing tree on the bank stays as natural decor.
+#        VFEPD_WoodenLogs (139, 134), VFEPD_HayBaleMedium (147, 130), VFEPD_FoodBox (147, 131) (the trader's load), Plant_YellowTallGrass fully grown (142, 130), (139, 131), (150, 131); the existing tree on the bank stays as natural decor.
 #        c: Belgian blue cow "Rosa" spawned (148, 133) at the wagon's rear facing West, forced to walk to (142, 133), one cell behind Nelim, so the cow plainly follows her. d: duster + hat, smile.
 #        e: Nelim at (147, 133) facing West is forced to walk to (141, 133), the cow in her tracks, one cell apart (v26: three cells apart, she faced away, REDO; v27 capture: already one cell apart, but 11 x 6 frame made her 12 px, REDO); INSTANT: she has just led the cow off the trader's wagon, both mid-stride along the bank (v25 capture: she stood still facing the camera, REDO); advance 25 ticks (v28: 60 ticks, both had arrived and stood, REDO), so both are mid-stride at the west half of the frame. f: rectangle (143, 132)-(150, 134), 7 x 3 cells (v28: 9 x 4, Nelim 15 px), wagon in frame at the east edge, both walkers in profile, about 274 px per cell at 1920.
 #        g: a farmer leads her new cow away from the trader's wagon at dawn; readable by the wagon and its load behind, the cow following her rope-less but in her steps, the lit fires. j: the cow about 85 px at 268 px, Nelim about 19 px (v28: 15 px); the wagon stays at the east edge. RISK: (141..146, 133) may not be standable; wagon moved to (149, 134), footprint unverified; 07 h may tint the coat (then 08 h); flat fog on the water side.
@@ -90,7 +90,7 @@ Feature: Beef Eaters Renew Workshop gallery, the day the herd moved in (props va
     And Nelim's Pickle Tools: I place the decor "VFEPD_WoodenWagon" at (149, 134)
     And Nelim's Pickle Tools: I place the decor "VFEPD_WoodenLogs" at (139, 134)
     And Nelim's Pickle Tools: I place the decor "VFEPD_HayBaleMedium" at (147, 130)
-    And Nelim's Pickle Tools: I place the decor "VFEPD_FoodBox" at (147, 132)
+    And Nelim's Pickle Tools: I place the decor "VFEPD_FoodBox" at (147, 131)
     And Nelim's Pickle Tools: I place the decor "Plant_YellowTallGrass" at (142, 130) fully grown
     And Nelim's Pickle Tools: I place the decor "Plant_YellowTallGrass" at (139, 131) fully grown
     And Nelim's Pickle Tools: I place the decor "Plant_YellowTallGrass" at (150, 131) fully grown
